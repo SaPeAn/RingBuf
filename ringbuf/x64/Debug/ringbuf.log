@@ -1,0 +1,3 @@
+﻿  main.c
+C:\C test\ringbuf\ringbuf\main.c(17,12): warning C4267: =: преобразование из "size_t" в "uint8_t"; возможна потеря данных
+  ringbuf.vcxproj -> C:\C test\ringbuf\x64\Debug\ringbuf.exe
